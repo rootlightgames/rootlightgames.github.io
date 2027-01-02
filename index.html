@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Wynd's Tale | Root Light Games</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self'; img-src 'self'; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Wynd's Tale: a fantasy adventure to explore with friends. Early test version for Windows, for invited friends.">
+<meta name="theme-color" content="#173a70">
+<link rel="icon" href="art/icon.png">
+<link rel="stylesheet" href="style.css">
+<script src="download.js" defer></script>
+</head>
+<body>
+<header class="hero">
+  <nav>
+    <span class="brand"><img src="art/icon.png" alt="" width="44" height="44">Root Light Games</span>
+    <a href="#start">How to start</a>
+  </nav>
+  <div class="intro">
+    <h1>Wynd's Tale</h1>
+    <p class="tagline">An adventure under the sky whale</p>
+    <p class="lead">Explore a big fantasy world with your friends. Build a house, ride a dragon, sail out to the Kraken.</p>
+
+    <section class="gate" id="gate" aria-label="Download">
+      <form id="ask">
+        <p class="alpha"><b>Alpha</b> An early test version, for invited friends only.</p>
+        <label for="password">Password</label>
+        <div class="row">
+          <input id="password" type="text" autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="The words you got from us">
+          <button id="open" type="submit">Download</button>
+        </div>
+        <p class="note" id="message" role="status">For Windows. No password yet? Ask the friend who sent you here.</p>
+        <p class="note terms">By downloading you accept the <a href="terms.html">Alpha terms</a>. Read what happens with your data under <a href="terms.html#privacy">Privacy</a>. Under 16? Ask a parent first.</p>
+      </form>
+
+      <div id="work" hidden>
+        <p class="stage" id="stage" role="status">Getting the game</p>
+        <progress id="bar" max="1" value="0" aria-labelledby="stage"></progress>
+        <p class="note" id="detail"></p>
+        <button id="save" type="button" hidden>Save the game again</button>
+        <button id="retry" type="button" hidden>Continue</button>
+      </div>
+    </section>
+  </div>
+</header>
+
+<main>
+<section class="films">
+  <h2>Filmed in the game</h2>
+  <div class="reel">
+    <figure><video src="art/film-dragons.mp4" poster="art/film-dragons.jpg" muted loop playsinline preload="none"></video><figcaption>Fly over the land on a dragon</figcaption></figure>
+    <figure><video src="art/film-mushrooms.mp4" poster="art/film-mushrooms.jpg" muted loop playsinline preload="none"></video><figcaption>A forest that glows at night</figcaption></figure>
+    <figure><video src="art/film-kraken.mp4" poster="art/film-kraken.jpg" muted loop playsinline preload="none"></video><figcaption>Something big lives in the Far Sea</figcaption></figure>
+    <figure><video src="art/film-whale.mp4" poster="art/film-whale.jpg" muted loop playsinline preload="none"></video><figcaption>Walk in the garden on the whale</figcaption></figure>
+  </div>
+</section>
+
+<section class="worlds">
+  <h2>Jump into the castle's paintings</h2>
+  <p>Huge pictures hang in the throne hall. Walk into one and you stand in its world.</p>
+  <div>
+    <figure><img src="art/pillow.webp" alt="In the game: a sleeping pink cloud with a nightcap and a rainbow slide" width="1120" height="630" loading="lazy"><figcaption><h3>Pillow Sky</h3>Climb a sleeping cloud and slide down the rainbow.</figcaption></figure>
+    <figure><img src="art/stars.webp" alt="In the game: a smiling striped planet with a ring of platforms" width="1120" height="630" loading="lazy"><figcaption><h3>Starlight Hop</h3>Hop from planet to planet.</figcaption></figure>
+    <figure><img src="art/candy.webp" alt="In the game: a giant laughing chocolate cake among lollipops" width="1120" height="630" loading="lazy"><figcaption><h3>Candy Valley</h3>Climb the giant cake to the party on top.</figcaption></figure>
+    <figure><img src="art/derby.webp" alt="In the game: wind-up toy animals at the start of a race, a teddy bear waves the flag" width="1120" height="630" loading="lazy"><figcaption><h3>Wind-up Derby</h3>Race wind-up toys through a child's bedroom.</figcaption></figure>
+  </div>
+</section>
+
+<section class="start" id="start">
+  <div>
+    <h2>How to start</h2>
+    <ol>
+      <li><b>Type the password</b> and keep this page open while the game downloads. If the internet drops, it carries on where it stopped.</li>
+      <li><b>Unpack the zip first.</b> Right-click it and choose “Extract All”. Keep the two files together in that folder and don't rename them: the small one tells the game that you are invited. Then open the game. Nothing needs to be installed.</li>
+      <li><b>Windows may say it doesn't know the program.</b> The game is not signed yet. Choose “More info”, then “Run anyway”, but only for a file you got from this page.</li>
+      <li><b>Some Windows 11 computers block the game completely.</b> The message names “Smart App Control” (in French “Contrôle intelligent des applications”) and has no “Run anyway”. It blocks the game because it is not signed yet, and it can't make an exception for one program. Switching it off lowers the protection against all unknown programs. We don't ask anyone to do that. It is the computer owner's own decision. If you leave it on, the game can't run on that computer for now.</li>
+      <li><b>The first start takes a minute or two.</b> After that the game offers new versions by itself, so you only download it here once.</li>
+      <li><b>Play together.</b> One of you hosts a game and sends the others the join code.</li>
+    </ol>
+  </div>
+  <div>
+    <h2>What you need</h2>
+    <dl>
+      <dt>System</dt><dd>Windows 10 or 11, 64-bit. Not for Mac, phone or tablet.</dd>
+      <dt>Memory</dt><dd>8 GB, better 16 GB</dd>
+      <dt>Graphics</dt><dd>A GeForce GTX 1660 or better for High. Older cards: choose Low.</dd>
+      <dt>Free space</dt><dd>4 GB, for the download and later updates</dd>
+      <dt>Browser</dt><dd>Chrome, Edge or Firefox, in a normal window (not a private one)</dd>
+    </dl>
+    <p class="note">This is an alpha: things will break, and some will change. Tell us what you find.</p>
+  </div>
+</section>
+</main>
+
+<footer><img src="art/whale.webp" alt="" width="180" height="164" loading="lazy"><p>Wynd's Tale by Root Light Games. We use no cookies and no tracking. Your password never leaves your computer.<br><a href="terms.html">Alpha terms</a> · <a href="terms.html#privacy">Privacy</a> · <a href="terms.html#contact">Contact</a></p></footer>
+</body>
+</html>
